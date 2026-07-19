@@ -1,18 +1,17 @@
 # Estado del Proyecto — Finzo
 
 ## Fase actual
-FASE 0 — Cimientos
+FASE 1 — Convertir el prototipo en app real
 
 ## Hecho
 - Cuenta de GitHub creada.
-- Repositorio creado.
+- Repositorio creado y con los 3 archivos base subidos.
+- Cuenta de Firebase creada (proyecto "Finzo").
 - Prototipo visual (React/JSX) diseñado y aprobado en Claude: incluye Splash,
   Onboarding, Registro, Login, Setup de presupuesto, Home, Historial, Reportes,
   Configuración, Perfil, y función Premium (Ahorro con metas).
 
 ## Pendiente
-- Crear cuenta en Firebase.
-- Subir el archivo del prototipo (PresupuestoApp.jsx) a este repositorio como referencia de diseño.
 - Fase 1: reconstruir el prototipo como app real con Expo/React Native.
 
 ## Decisiones ya tomadas
